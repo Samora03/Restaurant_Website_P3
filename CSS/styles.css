@@ -1,0 +1,50 @@
+h1 {
+    color:#000000;
+
+}
+
+Nav {
+    color:#000000;
+}
+
+svg {
+ justify-content: center;
+ align-itms: center;
+}
+
+.bg-black {
+    background-color: #000000;
+}
+
+.btn-outline-success {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.hed_h {
+    height : 400px;
+}
+
+.card{
+    justify-content: center;
+    margin: auto;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background-color: #000000;
+   
+}
+.bg-body-secondary {
+    background-color:#000000;
+}
+
+.btn-primary {
+    background-color: #ffffff;
+    color:#000000;
+}
+
+.text-body-secondary {
+    color:#ffffff;
+}
